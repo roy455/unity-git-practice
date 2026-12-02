@@ -64,3 +64,5 @@ crashlytics-build.properties
 
 # macOS system files
 .DS_Store
+*.slnx
+*.sln
